@@ -7,6 +7,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Conditionals", "Conditional
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exercise7_Tests", "..\Exercise7_Tests\Exercise7_Tests.csproj", "{7504D63A-1736-49C8-AD12-5D1324B48886}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathsLibrary", "..\MathsLibrary\MathsLibrary.csproj", "{4BA565E8-6AED-4FF3-834C-FD456DA6BE9D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{7504D63A-1736-49C8-AD12-5D1324B48886}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7504D63A-1736-49C8-AD12-5D1324B48886}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7504D63A-1736-49C8-AD12-5D1324B48886}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4BA565E8-6AED-4FF3-834C-FD456DA6BE9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BA565E8-6AED-4FF3-834C-FD456DA6BE9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BA565E8-6AED-4FF3-834C-FD456DA6BE9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BA565E8-6AED-4FF3-834C-FD456DA6BE9D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
